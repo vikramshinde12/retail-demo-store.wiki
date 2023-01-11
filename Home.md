@@ -13,3 +13,4 @@ Day Description
 6. Created monorepo
    - Multiple microservices will be created in single repo
    - The Build pipeline will trigger for the service which has changes.
+7. Added Slack Integration to GitHub to get alerts on GitHub Actions. Ref: https://github.com/integrations/slack
