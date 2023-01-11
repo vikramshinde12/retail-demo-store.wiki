@@ -2,6 +2,7 @@
 
 Main purpose of this repo is to create end-2-end Retail Demo Store in Google Cloud Project 
 
+Day Description
 1. Created a sample frontend service
 2. Deployed on Kubernetes
 3. Create a cloud armor rules using Terraform
@@ -9,4 +10,6 @@ Main purpose of this repo is to create end-2-end Retail Demo Store in Google Clo
 5. GitHub Actions to add python CI and Terraform CI
  - Python CI: Checks Python linting, formatting and Type checking using flake8, black, mypy and pycodestyle
  - Terraform CI: Checks Terraform format and validates
-   
+6. Created monorepo
+   - Multiple microservices will be created in single repo
+   - The Build pipeline will trigger for the service which has changes.
