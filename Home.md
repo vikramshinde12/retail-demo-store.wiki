@@ -14,3 +14,4 @@ Day Description
    - Multiple microservices will be created in single repo
    - The Build pipeline will trigger for the service which has changes.
 7. Added Slack Integration to GitHub to get alerts on GitHub Actions. Ref: https://github.com/integrations/slack
+8. Deploy to GKE using Github Actions. 
