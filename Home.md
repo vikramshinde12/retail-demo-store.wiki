@@ -15,3 +15,4 @@ Day Description
    - The Build pipeline will trigger for the service which has changes.
 7. Added Slack Integration to GitHub to get alerts on GitHub Actions. Ref: https://github.com/integrations/slack
 8. Deploy to GKE using Github Actions. 
+9. Added Codecoverage [![codecov](https://codecov.io/gh/vikramshinde12/retail-demo-store/branch/RDS-12_codecov/graph/badge.svg?token=aKq85ZWS4D)](https://codecov.io/gh/vikramshinde12/retail-demo-store) 
